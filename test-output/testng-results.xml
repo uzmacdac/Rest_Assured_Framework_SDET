@@ -1,0 +1,191 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="10" passed="10" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-05-26T17:11:43 IST" name="Suite" finished-at="2026-05-26T17:12:06 IST" duration-ms="22078">
+    <groups>
+    </groups>
+    <test started-at="2026-05-26T17:11:43 IST" name="Test" finished-at="2026-05-26T17:12:06 IST" duration-ms="22078">
+      <class name="api.tests.UserTests">
+        <test-method is-config="true" signature="setupData()[pri:0, instance:api.tests.UserTests@6a78afa0]" started-at="2026-05-26T17:11:44 IST" name="setupData" finished-at="2026-05-26T17:11:44 IST" duration-ms="236" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setupData -->
+        <test-method signature="testCreateUserUsingPOST()[pri:1, instance:api.tests.UserTests@6a78afa0]" started-at="2026-05-26T17:11:44 IST" name="testCreateUserUsingPOST" finished-at="2026-05-26T17:11:48 IST" duration-ms="4709" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCreateUserUsingPOST -->
+        <test-method signature="testGetUserUsingGET()[pri:2, instance:api.tests.UserTests@6a78afa0]" started-at="2026-05-26T17:11:49 IST" name="testGetUserUsingGET" finished-at="2026-05-26T17:11:50 IST" duration-ms="1608" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testGetUserUsingGET -->
+        <test-method signature="testUpdateUserUsingPUT()[pri:3, instance:api.tests.UserTests@6a78afa0]" started-at="2026-05-26T17:11:50 IST" name="testUpdateUserUsingPUT" finished-at="2026-05-26T17:11:53 IST" duration-ms="3064" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testUpdateUserUsingPUT -->
+        <test-method signature="testDeleteUserUsingDELETE()[pri:4, instance:api.tests.UserTests@6a78afa0]" started-at="2026-05-26T17:11:53 IST" name="testDeleteUserUsingDELETE" finished-at="2026-05-26T17:11:55 IST" duration-ms="1534" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testDeleteUserUsingDELETE -->
+      </class> <!-- api.tests.UserTests -->
+      <class name="api.tests.DataDrivenUserTests">
+        <test-method signature="createUserUsingPOST(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:1, instance:api.tests.DataDrivenUserTests@6989da5e]" started-at="2026-05-26T17:11:56 IST" name="createUserUsingPOST" data-provider="Data" finished-at="2026-05-26T17:11:58 IST" duration-ms="1609" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[101]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[test_Priya]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[Priya]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[Patil]]>
+              </value>
+            </param>
+            <param index="4">
+              <value>
+                <![CDATA[priya@gmail.com]]>
+              </value>
+            </param>
+            <param index="5">
+              <value>
+                <![CDATA[priya@123]]>
+              </value>
+            </param>
+            <param index="6">
+              <value>
+                <![CDATA[9988776655]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- createUserUsingPOST -->
+        <test-method signature="createUserUsingPOST(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:1, instance:api.tests.DataDrivenUserTests@6989da5e]" started-at="2026-05-26T17:11:58 IST" name="createUserUsingPOST" data-provider="Data" finished-at="2026-05-26T17:11:59 IST" duration-ms="1534" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[102]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[test_John]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[John]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[Doe]]>
+              </value>
+            </param>
+            <param index="4">
+              <value>
+                <![CDATA[john@gmail.com]]>
+              </value>
+            </param>
+            <param index="5">
+              <value>
+                <![CDATA[john@123]]>
+              </value>
+            </param>
+            <param index="6">
+              <value>
+                <![CDATA[1122334455]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- createUserUsingPOST -->
+        <test-method signature="createUserUsingPOST(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:1, instance:api.tests.DataDrivenUserTests@6989da5e]" started-at="2026-05-26T17:11:59 IST" name="createUserUsingPOST" data-provider="Data" finished-at="2026-05-26T17:12:01 IST" duration-ms="1541" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[103]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[test_Lili]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[Lili]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[Chan]]>
+              </value>
+            </param>
+            <param index="4">
+              <value>
+                <![CDATA[lili@gmail.com]]>
+              </value>
+            </param>
+            <param index="5">
+              <value>
+                <![CDATA[lili@123]]>
+              </value>
+            </param>
+            <param index="6">
+              <value>
+                <![CDATA[6655449988]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- createUserUsingPOST -->
+        <test-method signature="deleteUserUsingDELETE(java.lang.String)[pri:2, instance:api.tests.DataDrivenUserTests@6989da5e]" started-at="2026-05-26T17:12:01 IST" name="deleteUserUsingDELETE" data-provider="UserNames" finished-at="2026-05-26T17:12:02 IST" duration-ms="1618" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[test_Priya]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- deleteUserUsingDELETE -->
+        <test-method signature="deleteUserUsingDELETE(java.lang.String)[pri:2, instance:api.tests.DataDrivenUserTests@6989da5e]" started-at="2026-05-26T17:12:02 IST" name="deleteUserUsingDELETE" data-provider="UserNames" finished-at="2026-05-26T17:12:04 IST" duration-ms="1537" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[test_John]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- deleteUserUsingDELETE -->
+        <test-method signature="deleteUserUsingDELETE(java.lang.String)[pri:2, instance:api.tests.DataDrivenUserTests@6989da5e]" started-at="2026-05-26T17:12:04 IST" name="deleteUserUsingDELETE" data-provider="UserNames" finished-at="2026-05-26T17:12:06 IST" duration-ms="1629" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[test_Lili]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- deleteUserUsingDELETE -->
+      </class> <!-- api.tests.DataDrivenUserTests -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
