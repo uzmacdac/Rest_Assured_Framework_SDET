@@ -29,6 +29,7 @@ public class Listeners implements ITestListener {
 		//test.createNode(result.getName());
 		// Assign unique thread id 
 		extent_threadLocal.set(test);
+		
     }
 
     @Override
