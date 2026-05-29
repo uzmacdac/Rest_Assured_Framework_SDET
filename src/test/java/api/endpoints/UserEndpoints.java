@@ -8,9 +8,13 @@ import api.payload.User;
 import io.restassured.http.ContentType;
 import io.restassured.response.Response;
 
+import java.util.ResourceBundle;
+
 
 // Created to perform -> Create, Read, Update & Delete request for the user API .
 public class UserEndpoints {
+	
+	
 	
 	public static Response createUser(User userPayload) {
 		Response response = given()

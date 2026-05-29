@@ -2,34 +2,34 @@
 <testng-results ignored="0" total="10" passed="10" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2026-05-26T17:23:12 IST" name="Suite" finished-at="2026-05-26T17:23:29 IST" duration-ms="17070">
+  <suite started-at="2026-05-29T16:09:08 IST" name="Suite" finished-at="2026-05-29T16:09:29 IST" duration-ms="21097">
     <groups>
     </groups>
-    <test started-at="2026-05-26T17:23:12 IST" name="Test" finished-at="2026-05-26T17:23:29 IST" duration-ms="17070">
-      <class name="api.tests.UserTests">
-        <test-method is-config="true" signature="setupData()[pri:0, instance:api.tests.UserTests@20bd8be5]" started-at="2026-05-26T17:23:12 IST" name="setupData" finished-at="2026-05-26T17:23:12 IST" duration-ms="170" status="PASS">
+    <test started-at="2026-05-29T16:09:08 IST" name="Test" finished-at="2026-05-29T16:09:29 IST" duration-ms="21097">
+      <class name="api.tests.UserTestsUsingRoutesProperties">
+        <test-method is-config="true" signature="setupData()[pri:0, instance:api.tests.UserTestsUsingRoutesProperties@3bcd05cb]" started-at="2026-05-29T16:09:08 IST" name="setupData" finished-at="2026-05-29T16:09:08 IST" duration-ms="146" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setupData -->
-        <test-method signature="testCreateUserUsingPOST()[pri:1, instance:api.tests.UserTests@20bd8be5]" started-at="2026-05-26T17:23:12 IST" name="testCreateUserUsingPOST" finished-at="2026-05-26T17:23:15 IST" duration-ms="3161" status="PASS">
+        <test-method signature="testCreateUserUsingPOST()[pri:1, instance:api.tests.UserTestsUsingRoutesProperties@3bcd05cb]" started-at="2026-05-29T16:09:08 IST" name="testCreateUserUsingPOST" finished-at="2026-05-29T16:09:11 IST" duration-ms="2952" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- testCreateUserUsingPOST -->
-        <test-method signature="testGetUserUsingGET()[pri:2, instance:api.tests.UserTests@20bd8be5]" started-at="2026-05-26T17:23:15 IST" name="testGetUserUsingGET" finished-at="2026-05-26T17:23:16 IST" duration-ms="1278" status="PASS">
+        <test-method signature="testGetUserUsingGET()[pri:2, instance:api.tests.UserTestsUsingRoutesProperties@3bcd05cb]" started-at="2026-05-29T16:09:11 IST" name="testGetUserUsingGET" finished-at="2026-05-29T16:09:12 IST" duration-ms="1409" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- testGetUserUsingGET -->
-        <test-method signature="testUpdateUserUsingPUT()[pri:3, instance:api.tests.UserTests@20bd8be5]" started-at="2026-05-26T17:23:16 IST" name="testUpdateUserUsingPUT" finished-at="2026-05-26T17:23:19 IST" duration-ms="2671" status="PASS">
+        <test-method signature="testUpdateUserUsingPUT()[pri:3, instance:api.tests.UserTestsUsingRoutesProperties@3bcd05cb]" started-at="2026-05-29T16:09:12 IST" name="testUpdateUserUsingPUT" finished-at="2026-05-29T16:09:15 IST" duration-ms="2628" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- testUpdateUserUsingPUT -->
-        <test-method signature="testDeleteUserUsingDELETE()[pri:4, instance:api.tests.UserTests@20bd8be5]" started-at="2026-05-26T17:23:19 IST" name="testDeleteUserUsingDELETE" finished-at="2026-05-26T17:23:20 IST" duration-ms="1262" status="PASS">
+        <test-method signature="testDeleteUserUsingDELETE()[pri:4, instance:api.tests.UserTestsUsingRoutesProperties@3bcd05cb]" started-at="2026-05-29T16:09:15 IST" name="testDeleteUserUsingDELETE" finished-at="2026-05-29T16:09:16 IST" duration-ms="1234" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- testDeleteUserUsingDELETE -->
-      </class> <!-- api.tests.UserTests -->
+      </class> <!-- api.tests.UserTestsUsingRoutesProperties -->
       <class name="api.tests.DataDrivenUserTests">
-        <test-method signature="createUserUsingPOST(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:1, instance:api.tests.DataDrivenUserTests@4ee203eb]" started-at="2026-05-26T17:23:21 IST" name="createUserUsingPOST" data-provider="Data" finished-at="2026-05-26T17:23:22 IST" duration-ms="1252" status="PASS">
+        <test-method signature="createUserUsingPOST(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:1, instance:api.tests.DataDrivenUserTests@10289886]" started-at="2026-05-29T16:09:18 IST" name="createUserUsingPOST" data-provider="Data" finished-at="2026-05-29T16:09:19 IST" duration-ms="1122" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -70,7 +70,7 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- createUserUsingPOST -->
-        <test-method signature="createUserUsingPOST(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:1, instance:api.tests.DataDrivenUserTests@4ee203eb]" started-at="2026-05-26T17:23:22 IST" name="createUserUsingPOST" data-provider="Data" finished-at="2026-05-26T17:23:23 IST" duration-ms="1259" status="PASS">
+        <test-method signature="createUserUsingPOST(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:1, instance:api.tests.DataDrivenUserTests@10289886]" started-at="2026-05-29T16:09:19 IST" name="createUserUsingPOST" data-provider="Data" finished-at="2026-05-29T16:09:21 IST" duration-ms="1271" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -111,7 +111,7 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- createUserUsingPOST -->
-        <test-method signature="createUserUsingPOST(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:1, instance:api.tests.DataDrivenUserTests@4ee203eb]" started-at="2026-05-26T17:23:23 IST" name="createUserUsingPOST" data-provider="Data" finished-at="2026-05-26T17:23:25 IST" duration-ms="1277" status="PASS">
+        <test-method signature="createUserUsingPOST(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:1, instance:api.tests.DataDrivenUserTests@10289886]" started-at="2026-05-29T16:09:21 IST" name="createUserUsingPOST" data-provider="Data" finished-at="2026-05-29T16:09:23 IST" duration-ms="2627" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -152,7 +152,7 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- createUserUsingPOST -->
-        <test-method signature="deleteUserUsingDELETE(java.lang.String)[pri:2, instance:api.tests.DataDrivenUserTests@4ee203eb]" started-at="2026-05-26T17:23:25 IST" name="deleteUserUsingDELETE" data-provider="UserNames" finished-at="2026-05-26T17:23:26 IST" duration-ms="1244" status="PASS">
+        <test-method signature="deleteUserUsingDELETE(java.lang.String)[pri:2, instance:api.tests.DataDrivenUserTests@10289886]" started-at="2026-05-29T16:09:24 IST" name="deleteUserUsingDELETE" data-provider="UserNames" finished-at="2026-05-29T16:09:25 IST" duration-ms="1139" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -163,7 +163,7 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- deleteUserUsingDELETE -->
-        <test-method signature="deleteUserUsingDELETE(java.lang.String)[pri:2, instance:api.tests.DataDrivenUserTests@4ee203eb]" started-at="2026-05-26T17:23:26 IST" name="deleteUserUsingDELETE" data-provider="UserNames" finished-at="2026-05-26T17:23:27 IST" duration-ms="1277" status="PASS">
+        <test-method signature="deleteUserUsingDELETE(java.lang.String)[pri:2, instance:api.tests.DataDrivenUserTests@10289886]" started-at="2026-05-29T16:09:25 IST" name="deleteUserUsingDELETE" data-provider="UserNames" finished-at="2026-05-29T16:09:27 IST" duration-ms="1802" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -174,7 +174,7 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- deleteUserUsingDELETE -->
-        <test-method signature="deleteUserUsingDELETE(java.lang.String)[pri:2, instance:api.tests.DataDrivenUserTests@4ee203eb]" started-at="2026-05-26T17:23:27 IST" name="deleteUserUsingDELETE" data-provider="UserNames" finished-at="2026-05-26T17:23:29 IST" duration-ms="1295" status="PASS">
+        <test-method signature="deleteUserUsingDELETE(java.lang.String)[pri:2, instance:api.tests.DataDrivenUserTests@10289886]" started-at="2026-05-29T16:09:27 IST" name="deleteUserUsingDELETE" data-provider="UserNames" finished-at="2026-05-29T16:09:29 IST" duration-ms="2172" status="PASS">
           <params>
             <param index="0">
               <value>
